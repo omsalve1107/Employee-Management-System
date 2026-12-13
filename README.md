@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Employee Management System
 
 A web-based Employee Management System built with Java and Spring Boot. It provides basic CRUD operations for maintaining employee records in a MySQL database.
