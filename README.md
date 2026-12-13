@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Employee Management System
 
 A web-based Employee Management System built with Java and Spring Boot. It provides basic CRUD operations for maintaining employee records in a MySQL database.
@@ -115,3 +116,7 @@ Hibernate is configured with `ddl-auto=update`, so it updates the table schema w
 ## Author
 
 Om Salve
+=======
+# Employee-Management-System
+Employee Management System using Java, Spring Boot,  MySQL, REST APIs and Thymeleaf .
+>>>>>>> e5c50b39048920dc348f0e6840f24a0db5a53270
